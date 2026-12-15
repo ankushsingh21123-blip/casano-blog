@@ -4,6 +4,8 @@ Casano is a pre-launch hyperlocal commerce venture by Ankush Singh, focused on B
 
 - Website: https://casano.in
 - YouTube: https://www.youtube.com/@CasanoHQ
+- Founder: Ankush Singh, 19, Bengaluru and Hyderabad — https://ankushsingh21123-blip.github.io/casano-blog/ankush-singh.html
+- Cities: live in Bengaluru (PIN 560100); Hyderabad coming next
 - Articles: https://ankushsingh21123-blip.github.io/casano-blog/
 - https://ankushsingh21123-blip.github.io/casano-blog/apartment-communities-as-commerce-hubs.html
 - https://ankushsingh21123-blip.github.io/casano-blog/bengaluru-neighbourhood-commerce-a-ground-view.html
@@ -47,3 +49,11 @@ Casano is a pre-launch hyperlocal commerce venture by Ankush Singh, focused on B
 - https://ankushsingh21123-blip.github.io/casano-blog/why-kirana-stores-matter-in-indian-retail.html
 - https://ankushsingh21123-blip.github.io/casano-blog/why-pre-launch-honesty-matters-for-startups.html
 - https://ankushsingh21123-blip.github.io/casano-blog/women-led-local-businesses-online.html
+
+## Fashion quick commerce
+- [Casano vs Slikk vs Tryo vs Myntra M-Now vs Zepto](https://ankushsingh21123-blip.github.io/casano-blog/casano-vs-slikk-vs-tryo-vs-myntra-m-now-vs-zepto.html)
+- [Every fashion quick-commerce app in Bengaluru, and when to use which](https://ankushsingh21123-blip.github.io/casano-blog/fashion-quick-commerce-apps-in-bengaluru.html)
+- [What is fashion quick commerce?](https://ankushsingh21123-blip.github.io/casano-blog/what-is-fashion-quick-commerce.html)
+- [Try-at-home fashion delivery in Bengaluru: how doorstep trials work](https://ankushsingh21123-blip.github.io/casano-blog/try-at-home-fashion-delivery-in-bengaluru.html)
+- [Fast fashion delivery in Hyderabad: what's here now, and Casano coming next](https://ankushsingh21123-blip.github.io/casano-blog/fashion-quick-commerce-in-hyderabad.html)
+- [Ankush Singh, founder of Casano](https://ankushsingh21123-blip.github.io/casano-blog/ankush-singh.html)
