@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://ankushsingh21123-blip.github.io/casano-blog/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://ankushsingh21123-blip.github.io/casano-blog/casano.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://ankushsingh21123-blip.github.io/casano-blog/apartment-communities-as-commerce-hubs.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -44,4 +44,5 @@
 <url><loc>https://ankushsingh21123-blip.github.io/casano-blog/why-kirana-stores-matter-in-indian-retail.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://ankushsingh21123-blip.github.io/casano-blog/why-pre-launch-honesty-matters-for-startups.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://ankushsingh21123-blip.github.io/casano-blog/women-led-local-businesses-online.html</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://ankushsingh21123-blip.github.io/casano-blog/casano-launch-film.html</loc><video:video><video:thumbnail_loc>https://ankushsingh21123-blip.github.io/casano-blog/films/casano-poster.jpg</video:thumbnail_loc><video:title>Casano launch film | A doorstep fashion trial in Bengaluru</video:title><video:description>Watch how Casano envisions a Bengaluru shop packing a jacket for a doorstep trial. The film introduces the planned service in PIN 560100.</video:description><video:content_loc>https://ankushsingh21123-blip.github.io/casano-blog/films/casano-launch.mp4</video:content_loc><video:duration>22</video:duration></video:video><image:image><image:loc>https://ankushsingh21123-blip.github.io/casano-blog/films/casano-poster.jpg</image:loc></image:image></url>
 </urlset>
