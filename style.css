@@ -169,3 +169,11 @@ table { border-collapse: collapse; width: 100%; font-size: .92rem; font-family: 
 th, td { border: 1px solid var(--line); padding: .5rem .6rem; text-align: left; vertical-align: top; }
 thead th { background: var(--accent-soft); }
 tbody th { background: var(--surface); font-weight: 600; }
+
+.article-search { margin: 2rem 0; }
+.article-search label { display:block; font-weight: 600; margin-bottom:.4rem; }
+.article-search div { display:flex; gap:.5rem; }
+.article-search input, .article-search button { font:inherit; min-height:44px; border:1px solid var(--muted); border-radius:.35rem; padding:.5rem .65rem; }
+.article-search input { min-width:0; flex:1; background:var(--surface); color:var(--text); }
+.article-search button { background:var(--accent); color:white; cursor:pointer; }
+.article-search output { display:block; font-size:.9rem; margin-top:.35rem; color:var(--muted); }
